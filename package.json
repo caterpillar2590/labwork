@@ -1,0 +1,10 @@
+{
+  "name": "temperature-converter",
+  "version": "1.0.0",
+  "main": "converter.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "author": "Your Name",
+  "license": "ISC"
+}
